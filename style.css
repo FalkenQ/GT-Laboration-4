@@ -93,13 +93,35 @@ body {
 
 /* Video Styles */
 #season1, 
-#season2 {
+#season2,
+#bottom-video {
     width: 100%;
     height: 45vw;
     object-fit: cover;
 }
 
+/* Bottom Video Styles */
+.bottom-video-container {
+    display: grid;
+    grid-template-areas: "stack";
+}
 
+#bottom-video {
+    grid-area: stack;
+    z-index: -1;
+}
+
+.video-button {
+    grid-area: stack;
+    z-index: 1;
+
+    justify-self: center;
+    align-self: end;
+    margin-bottom: 1.5rem;
+
+    width: 7rem;
+    height: 2rem;
+}
 
 @media (max-width: 768px) {
     /* Logo Styles */
@@ -110,5 +132,11 @@ body {
     /* Navbar Styles */
     .navbar ul {
         gap: 1rem;
+    }
+
+    /* Cart Icon Styles */
+    .cart-icon img {
+        width: 2.2rem;
+        padding-right: 0.5rem;
     }
 }
