@@ -181,6 +181,18 @@ body {
         padding-right: 0.5rem;
     }
 
+    /* Product Styles */
+    .product img {
+        width: 12rem;
+        height: 13rem;
+
+        border-radius: 5px;
+    }
+
+    .product h3 {
+        font-size: 1rem;
+    }
+
     /* bottom Video Styles */
     .video-button {
         margin-bottom: 1.5rem;
