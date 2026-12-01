@@ -58,5 +58,24 @@ body {
     text-decoration: underline;
 }
 
+/* Video Styles */
+#season1, 
+#season2 {
+    width: 100%;
+    height: 45vw;
+    object-fit: cover;
+}
 
 
+
+@media (max-width: 768px) {
+    /* Logo Styles */
+    .logo {
+        font-size: 3.5rem;
+    }
+
+    /* Navbar Styles */
+    .navbar ul {
+        gap: 1rem;
+    }
+}
