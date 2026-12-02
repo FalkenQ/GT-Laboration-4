@@ -9,6 +9,10 @@
         <!-- CSS -->
         <link rel="stylesheet" href="style.css">
 
+        <!-- Lightbox -->
+         <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.12.0/js/lightbox-plus-jquery.min.js" defer></script>
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.12.0/css/lightbox.min.css">
+
         <!-- Google Fonts -->
          <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
@@ -45,19 +49,44 @@
             <section class="product-container-season">
                 <h2>SEASON 1</h2>
 
-                <article class="product">
+                <article aria-labelledby="icon-title" class="product">
                     <a href="products/icon.html">
-                        <img src="assets/icon.jpg" alt="Vit t-shirt med logga på bröstet">
-                        <h3>001 - ICON T-Shirt</h3>
+                        <picture>
+                            <source
+                            type="image/webp"
+                            srcset="assets/icon/icon-640.webp 3x,
+                                    assets/icon/icon-1440.webp 1x"
+                            alt="Vit t-shirt med logga på bröstet">
+
+                            <img 
+                            src="assets/icon/icon-1440.jpg"
+                            srcset="assets/icon/icon-640.jpg 3x,
+                                    assets/icon/icon-1440.jpg 1x"
+                            alt="Vit t-shirt med logga på bröstet">
+                        </picture>
                     </a>
+                        <h3 id="icon-title">001 - ICON T-Shirt</h3>
                 </article>
 
-                <article class="product">
+                <article aria-labelledby="bushi-title" class="product">
                     <a href="products/bushi.html">
-                        <img src="assets/bushi.jpg" alt="Svart hoodie med tryck på bröstet">
-                        <h3>002 - BUSHI Hoodie</h3>
+                        <picture>
+                            <source
+                            type="image/webp"
+                            srcset="assets/bushi/bushi-640.webp 3x,
+                                    assets/bushi/bushi-1440.webp 1x"
+                            alt="Svart hoodie med tryck på bröstet">
+
+                            <img 
+                            src="assets/bushi/bushi-1440.jpg"
+                            srcset="assets/bushi/bushi-640.jpg 3x,
+                                    assets/bushi/bushi-1440.jpg 1x"
+                            alt="Svart hoodie med tryck på bröstet">
+                        </picture>
                     </a>
+                        <h3 id="bushi-title">002 - BUSHI Hoodie</h3>
                 </article>
+
             </section>
 
 
@@ -68,8 +97,16 @@
                     <source src="video/season2.mp4" type="video/mp4">
                 </video>
 
-                <button type="button" class="video-button">Season 2</button>
+                <a href="season2.html" class="video-button">
+                    <h2>SEASON 2</h2>
+                </a>
             </div>
         </main>
+
+        <footer>
+            <p>ICONIC</p>
+            <a href="about.html">Om oss</a>
+            <p>&copy; 2026 ICONIC</p>
+        </footer>
     </body>
 </html>

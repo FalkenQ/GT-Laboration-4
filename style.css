@@ -158,10 +158,21 @@ body {
     align-self: end;
     margin-bottom: 2.5rem;
 
-    width: 12rem;
-    height: 3rem;
+    text-decoration: none;
+}
 
+.video-button h2 {
+    font-family: var(--Poppins);
+    font-weight: 700;
+    font-size: 1.5rem;
+
+    color: white;
+    background-color: rgb(75, 74, 74);
+
+    border: 2px solid black;
     border-radius: 10px;
+
+    padding: 0.5rem 2rem;
 }
 
 @media (max-width: 768px) {
@@ -195,9 +206,12 @@ body {
 
     /* bottom Video Styles */
     .video-button {
-        margin-bottom: 1.5rem;
+        margin-bottom: 0;
+    }
 
-        width: 7rem;
-        height: 2rem;
+    .video-button h2 {
+        font-size: 1rem;
+
+    padding: 0.3rem 1rem;
     }
 }
