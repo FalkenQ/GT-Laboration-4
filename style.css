@@ -104,6 +104,9 @@ body {
 .product-container-season {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    
+    margin: 0 2rem;
+    gap: 2rem;
 }
 
 .product-container-season h2 {
@@ -117,6 +120,9 @@ body {
 
 .product {
     justify-self: center;
+
+    width: 100%;
+    max-width: 38rem;
 }
 
 .product h3 {
@@ -133,7 +139,7 @@ body {
 }
 
 .product img {
-    width: 38rem;
+    width: 100%;
     height: auto;
 
     border-radius: 10px;
@@ -163,14 +169,11 @@ body {
 
 .video-button h2 {
     font-family: var(--Poppins);
-    font-weight: 700;
     font-size: 1.5rem;
+    font-weight: 300;
 
     color: white;
-    background-color: rgb(75, 74, 74);
-
-    border: 2px solid black;
-    border-radius: 10px;
+    background-color: rgb(0, 0, 0);
 
     padding: 0.5rem 2rem;
 }
@@ -208,10 +211,12 @@ footer a {
     }
 
     /* Product Styles */
-    .product img {
-        width: 12rem;
-        height: 13rem;
+    .product-container-season {
+        gap: 1rem;
+        margin: 0 1rem;
+    }
 
+    .product img {
         border-radius: 5px;
     }
 
@@ -227,6 +232,6 @@ footer a {
     .video-button h2 {
         font-size: 1rem;
 
-    padding: 0.3rem 1rem;
+        padding: 0.3rem 1rem;
     }
 }
