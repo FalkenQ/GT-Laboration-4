@@ -1,0 +1,66 @@
+:root {
+    --Poppins: 'Poppins', sans-serif;
+}
+
+html {
+    font-size: 16px;
+}
+
+header {
+    background-color: white;
+}
+
+body {
+    background-color: rgb(235, 235, 235);
+}
+
+.product-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-self: center;
+
+    margin-top: 5rem;
+    gap: 10rem;
+}
+
+.picture {
+    grid-column: 1;
+
+    justify-self: center;
+
+    width: 100%;
+    max-width: 30rem;
+}
+
+.picture img {
+    width: 100%;
+    height: auto;
+}
+
+.product-info {
+    grid-column: 2;
+}
+
+.product-info h2 {
+    font-family: var(--Poppins);
+    font-weight: 300;
+
+    justify-self: baseline;
+}
+
+.add-to-cart {
+    font-family: var(--Poppins);
+    font-weight: 500;
+    font-size: 1.7rem;
+
+    background-color: black;
+    color: white;
+    text-decoration: none;
+
+    padding: 0.5rem 1.75rem;
+    border-radius: 5px;
+}
+
+.add-to-cart:hover {
+    background-color: rgb(31, 30, 30);
+}

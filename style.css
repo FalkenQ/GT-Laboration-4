@@ -165,9 +165,7 @@ body {
     margin-bottom: 2.5rem;
 
     text-decoration: none;
-}
 
-.video-button h2 {
     font-family: var(--Poppins);
     font-size: 1.5rem;
     font-weight: 300;
@@ -176,6 +174,10 @@ body {
     background-color: rgb(0, 0, 0);
 
     padding: 0.5rem 2rem;
+}
+
+.video-button:hover {
+    background-color: rgb(31, 30, 30);
 }
 
 /* Footer styles */
