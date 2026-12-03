@@ -183,7 +183,6 @@ body {
 /* Footer styles */
 footer {
     padding-left: 1.5rem;
-    margin: 2rem 0;
 
     font-family: var(--Poppins);
 
@@ -228,12 +227,9 @@ footer a {
 
     /* bottom Video Styles */
     .video-button {
-        margin-bottom: 0;
-    }
+        font-size: 1.2rem;
 
-    .video-button h2 {
-        font-size: 1rem;
-
-        padding: 0.3rem 1rem;
+        margin-bottom: 0.5rem;
+        padding: 0.3rem 1.5rem;
     }
 }

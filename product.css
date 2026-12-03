@@ -14,6 +14,14 @@ body {
     background-color: rgb(235, 235, 235);
 }
 
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: white;
+}
+
 .product-details {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -50,7 +58,7 @@ body {
 
 .add-to-cart {
     font-family: var(--Poppins);
-    font-weight: 500;
+    font-weight: 300;
     font-size: 1.7rem;
 
     background-color: black;
@@ -61,6 +69,38 @@ body {
     border-radius: 5px;
 }
 
+.product-bio {
+    font-family: var(--Poppins);
+    font-size: 1.2rem;
+    width: 60%;
+}
+
 .add-to-cart:hover {
     background-color: rgb(31, 30, 30);
+}
+
+@media (max-width: 768px) {
+    .product-details {
+        display: flex;
+        flex-direction: column;
+
+        padding-bottom: 2rem;
+
+        height: 100vh;
+        margin: 3rem 1rem;
+        gap: 0;
+    }
+
+    .product-bio {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .add-to-cart {
+        display: block;
+
+        text-align: center;
+        font-size: 1.5rem;
+        border-radius: 0;
+    }
 }
