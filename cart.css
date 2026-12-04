@@ -1,0 +1,118 @@
+:root {
+    --Poppins: 'Poppins', sans-serif;
+}
+
+html {
+    font-size: 16px;
+}
+
+header {
+    background-color: white;
+}
+
+main {
+    flex: 1;
+}
+
+body {
+    background-color: rgb(235, 235, 235);
+
+    margin: 0;
+    padding: 0;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    left: 0;
+    bottom: 0;
+    background-color: white;
+}
+
+.cart-container {
+    font-family: var(--Poppins);
+
+    margin: 2rem;
+    padding: 0 2rem;
+}
+
+.cart-container h2 {
+    font-size: 2rem;
+}
+
+.cart-container table {
+    width: 100%;
+}
+
+.cart-container tr {
+    font-weight: 500;
+}
+
+.cart-container img {
+    width: 6rem;
+    height: auto;
+}
+
+.buttons {
+    display: flex;
+}
+
+.buttons .empty {
+    background-color: red;
+
+    display: block;
+    margin-left: auto;
+}
+
+button {
+    font-family: var(--Poppins);
+    font-size: 1.5rem;
+    font-weight: 300;
+
+    border: none;
+
+    padding: 0.5rem 2.5rem;
+    margin: 2rem 0;
+
+    background-color: black;
+    color: white;
+
+    cursor: pointer;
+}
+
+.cart-container tbody tr:hover {
+    background-color: white;
+}
+
+@media (max-width: 768px) {
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        margin: 0;
+    }
+
+    .buttons .empty {
+        margin-left: 0;
+        background-color: red;
+    }
+
+    .cart-container img {
+    width: 3rem;
+    height: auto;
+    }
+
+    .cart-container {
+        width: 90%;
+
+        margin: auto;
+        padding: 0;
+    }
+
+    .cart-container h2{
+        text-align: center;
+    }
+}
