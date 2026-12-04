@@ -1,0 +1,78 @@
+:root {
+    --Poppins: 'Poppins', sans-serif;
+}
+
+html {
+    font-size: 16px;
+}
+
+header {
+    background-color: white;
+}
+
+body {
+    background-color: rgb(235, 235, 235);
+}
+
+footer {
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: white;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
+    column-gap: 2rem;
+    row-gap: 6rem;
+
+    margin: 5rem;
+}
+
+.about-card {
+    display: grid;
+    grid-template-rows: subgrid;
+    gap: 0;
+    grid-row: span 3;
+
+    font-family: var(--Poppins);
+
+    background-color: red;
+}
+
+.about-card h2 {
+    color: white;
+    text-align: center;
+}
+
+.about-card p {
+    color:  white;
+
+    width: 70%;
+    margin: auto;
+    padding: 1rem 0;
+}
+
+.about-card a {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+
+    background-color: rgb(0, 0, 0);
+    
+    margin: 1rem 2rem;
+    padding: 1rem 2rem;
+}
+
+.about-card a:hover {
+    background-color: white;
+    color: black;
+}
+
+@media (max-width: 768px) {
+    .about-container {
+
+        margin: 2rem 1rem;
+    }
+}
