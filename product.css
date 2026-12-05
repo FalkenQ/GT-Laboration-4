@@ -35,16 +35,15 @@ footer {
 .product-details {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    justify-self: center;
 
-    margin-top: 5rem;
+    margin: 3rem 1rem;
     gap: 10rem;
 }
 
 .picture {
     grid-column: 1;
 
-    justify-self: center;
+    justify-self: end;
 
     width: 100%;
     max-width: 30rem;
@@ -63,7 +62,9 @@ footer {
     font-family: var(--Poppins);
     font-weight: 300;
 
-    justify-self: baseline;
+    margin-top: 0;
+
+    justify-content: start;
 }
 
 .add-to-cart {
@@ -78,15 +79,24 @@ footer {
     padding: 0.5rem 1.75rem;
     border-radius: 5px;
 }
-
 .product-bio {
     font-family: var(--Poppins);
     font-size: 1.2rem;
-    width: 60%;
+
+    width: 80%;
 }
 
 .add-to-cart:hover {
     background-color: rgb(31, 30, 30);
+}
+
+#icon-video {
+    grid-column: 1;
+
+    justify-self: end;
+
+    width: 100%;
+    max-width: 30rem;
 }
 
 @media (max-width: 768px) {
