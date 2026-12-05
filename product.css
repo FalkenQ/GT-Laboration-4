@@ -67,6 +67,16 @@ footer {
     justify-content: start;
 }
 
+.product-info h1 {
+    font-family: var(--Poppins);
+    font-size: 1.5rem;
+    font-weight: 300;
+
+    margin-top: 0;
+
+    justify-content: start;
+}
+
 .add-to-cart {
     font-family: var(--Poppins);
     font-weight: 300;
