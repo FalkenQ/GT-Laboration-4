@@ -114,6 +114,7 @@ body {
 #season2,
 #bottom-video {
     width: 100%;
+    aspect-ratio: 16 / 9;
     height: 45vw;
     object-fit: cover;
 }
