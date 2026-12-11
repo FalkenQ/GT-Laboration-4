@@ -62,8 +62,24 @@ footer {
 .buttons .empty {
     background-color: red;
 
+    transition: 0.5s ease;
+
     display: block;
     margin-left: auto;
+}
+
+.buttons .buy {
+    transition: 0.5s ease;
+}
+
+.buttons .empty:hover {
+    box-shadow: 0 0 5px #ae310e, 0 0 20px #ae310e, 0 0 50px #ae310e, 0 0 100px #ae310e;
+    border-radius: 10px;
+}
+
+.buttons .buy:hover {
+    box-shadow: 0 0 5px rgb(99, 99, 99), 0 0 20px rgb(99, 99, 99), 0 0 50px rgb(99, 99, 99), 0 0 100px rgb(99, 99, 99);
+    border-radius: 10px;
 }
 
 button {

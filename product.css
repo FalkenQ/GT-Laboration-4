@@ -86,9 +86,12 @@ footer {
     color: white;
     text-decoration: none;
 
+    transition: 0.5s ease;
+
     padding: 0.5rem 1.75rem;
     border-radius: 5px;
 }
+
 .product-bio {
     font-family: var(--Poppins);
     font-size: 1.2rem;
@@ -97,7 +100,9 @@ footer {
 }
 
 .add-to-cart:hover {
-    background-color: rgb(31, 30, 30);
+    background-color: rgb(255, 0, 0);
+    box-shadow: 0 0 5px #ae310e, 0 0 20px #ae310e, 0 0 50px #ae310e, 0 0 100px #ae310e;
+    border-radius: 10px;
 }
 
 #icon-video {

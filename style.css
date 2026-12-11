@@ -202,6 +202,7 @@ body {
     background-color: rgb(255, 0, 0);
     border: 1px solid #ae310e;
     box-shadow: 0 0 5px #ae310e, 0 0 20px #ae310e, 0 0 50px #ae310e, 0 0 100px #ae310e;
+    border-radius: 10px;
 }
 
 /* Footer styles */
