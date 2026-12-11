@@ -185,6 +185,8 @@ body {
 
     text-decoration: none;
 
+    transition: 0.5s ease;
+
     font-family: var(--Poppins);
     font-size: 1.5rem;
     font-weight: 300;
@@ -195,8 +197,11 @@ body {
     padding: 0.5rem 2rem;
 }
 
-.video-button:hover {
-    background-color: rgb(31, 30, 30);
+.video-button:hover,
+.video-button:focus {
+    background-color: rgb(255, 0, 0);
+    border: 1px solid #ae310e;
+    box-shadow: 0 0 5px #ae310e, 0 0 20px #ae310e, 0 0 50px #ae310e, 0 0 100px #ae310e;
 }
 
 /* Footer styles */
